@@ -1,0 +1,31 @@
+PHP __DIR__ : D:\Xampp\htdocs\financeflow
+
+Checked paths:
+D:\Xampp\htdocs\financeflow\PHPMailer-master\src\PHPMailer.php
+
+Folder found : D:\Xampp\htdocs\financeflow\PHPMailer-master\src\
+
+Root folder contents:
+.
+..
+.htaccess
+PHPMailer-master
+README.md
+api
+auth
+config
+cron
+dashboard.php
+financeapp.sql
+forgot-password.php
+includes
+index.php
+install.php
+login.php
+logout.php
+pages
+phpmailer_debug.txt
+register.php
+reset-password.php
+uploads
+verify.php
